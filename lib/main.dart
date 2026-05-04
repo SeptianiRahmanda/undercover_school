@@ -24,7 +24,9 @@ class UndercoverSchoolApp extends StatelessWidget {
           foregroundColor: Colors.black87,
           elevation: 0.5,
         ),
-        textButtonTheme: TextButton.styleFrom(foregroundColor: Colors.indigo),
+        textButtonTheme: TextButtonThemeData(
+          style: TextButton.styleFrom(foregroundColor: Colors.indigo),
+        ),
       ),
       initialRoute: Routes.login,
       routes: {
